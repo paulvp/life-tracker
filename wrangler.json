@@ -1,0 +1,13 @@
+{
+  "name": "life-tracker",
+  "compatibility_date": "2026-01-17",
+  "main": ".svelte-kit/cloudflare/_worker.js",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": ".svelte-kit/cloudflare",
+    "binding": "ASSETS"
+  },
+  "vars": {
+    "ENVIRONMENT": "production"
+  }
+}
