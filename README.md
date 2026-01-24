@@ -1,21 +1,4 @@
-# life-tracker
-
-## ✨ Features
-
-- 📊 **Interactive Heatmap**: Visual year-view grid tracking daily progress across multiple dimensions
-- 🎯 **Three Trackers**: Monitor Day Quality, Recovery, and Productivity levels with color-coded indicators
-- 🏆 **Achievement System**: Unlock 10+ achievements with XP rewards and progression tracking
-- 📈 **Analytics Dashboard**: View streaks, levels, detailed statistics, and performance trends
-- 👤 **User Profiles**: Secure user authentication and personalized data management
-- 🎨 **Neo-Brutalism Design**: Bold, modern interface with soft shadows and vibrant colors
-- 🌓 **Dark/Light Theme**: Automatic theme switching with localStorage persistence
-- 📱 **Fully Responsive**: Optimized for desktop, tablet, and mobile devices
-- ⚡ **Real-time Updates**: Debounced auto-save with instant UI feedback
-- 🔔 **Achievement Notifications**: Animated popups for unlocked achievements
-- 🗄️ **Neon PostgreSQL**: Serverless database with automatic scaling and edge support
-- ☁️ **Cloudflare Pages**: Fast global deployment with edge functions
-
-## 🚀 Setup
+## Setup
 
 ```bash
 git clone https://github.com/paulvp/life-tracker
@@ -37,7 +20,7 @@ cp .env.example .env
 | `OPENROUTER_API_KEY` | OpenRouter API key for AI insights (optional) |
 | `AI_MODEL` | OpenRouter model name (default: anthropic/claude-3-haiku) |
 
-## 📖 Usage
+## Usage
 
 ### Local Development
 
@@ -67,10 +50,10 @@ pnpm run deploy
    - Build command: `pnpm run build`
    - Build output directory: `.svelte-kit/cloudflare`
 6. Add environment variables in Settings → Environment variables
-7. Deploy! 🚀
+7. Deploy
 
 
-## ⚙️ Customization
+## ustomization
 
 ### Adding New Achievements
 
@@ -112,9 +95,9 @@ Edit `src/routes/+layout.svelte` CSS variables:
 3. Update API endpoints in `src/routes/api/entries/+server.js`
 
 
-## 🗄️ Database Schema
+## atabase Schema
 
-### Tables (Auto-created)
+### Tables
 
 **users**: User accounts and profiles
 - `id`, `username`, `email`, `created_at`
@@ -131,7 +114,7 @@ Edit `src/routes/+layout.svelte` CSS variables:
 **character_stats**: Character progression (future feature)
 - `id`, `user_id`, `display_name`, `health`, `mood`, `energy`
 
-## 🏆 Achievement System
+## Achievement System
 
 ### Available Achievements (10+)
 
@@ -146,37 +129,15 @@ Edit `src/routes/+layout.svelte` CSS variables:
 - 🏅 **Perfectionist** - 7 consecutive perfect days (+800 XP)
 - ⭐ **5K Club** - Earn 5000 XP (theme unlock)
 
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/CoolFeature`)
-3. Commit your changes (`git commit -m 'Add CoolFeature'`)
-4. Push to the branch (`git push origin feature/CoolFeature`)
-5. Open a Pull Request
-
-## 🔗 Links
+## Links
 
 - [SvelteKit Documentation](https://kit.svelte.dev/docs)
 - [Cloudflare Pages](https://pages.cloudflare.com/)
 - [Neon PostgreSQL](https://neon.tech/)
 - [OpenRouter AI](https://openrouter.ai/)
 
-## 💬 Support
-
-- Create an [Issue](https://github.com/paulvp/life-tracker/issues)
-- Check existing issues for solutions
-
-## ⚠️ Security Notice
-
-**NEVER commit your `.env` file with real credentials!**
-
-Always use `.env.example` as a template and add `.env` to `.gitignore`.
-
-## 📝 License
-
 MIT License
 
 ---
 
-<p align="center">Made with ☕️ and 🌃</p>
-<p align="center"><sub>add ⭐</sub></p>
+<p align="center">Made with ☕️</p>
